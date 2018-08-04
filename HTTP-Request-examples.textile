@@ -1,6 +1,6 @@
 Import the json on Postman
 
-`
+<pre><code>
 {
 	"info": {
 		"_postman_id": "c103f4cf-5ca4-4bbb-8651-a70936a95a4c",
@@ -495,4 +495,4 @@ Import the json on Postman
 		}
 	]
 }
-`
+</code></pre>
